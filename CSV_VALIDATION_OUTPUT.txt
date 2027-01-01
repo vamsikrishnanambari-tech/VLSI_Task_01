@@ -1,0 +1,2 @@
+PASS: 16 records checked; 0 mismatches.
+Boolean rule: Y = NOT(reset) AND enable AND input_a AND input_b

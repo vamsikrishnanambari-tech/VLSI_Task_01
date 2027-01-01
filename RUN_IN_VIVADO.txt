@@ -1,0 +1,10 @@
+VIVADO 2018.2 QUICK RUN
+1. Add rtl/digital_controller.v as Design Source.
+2. Add testbench/tb_digital_controller.v as Simulation Source.
+3. Set tb_digital_controller as Simulation Top.
+4. Run Simulation > Run Behavioral Simulation.
+5. Check the Tcl Console for ALL 16 TEST CASES PASSED.
+6. Save waveform configuration and add fresh screenshots to evidence/.
+
+Optional independent dataset check:
+python scripts/validate_csv.py
